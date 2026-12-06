@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: agora-emprestimos
+    runtime: docker
+    plan: free
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "3000"
+    disks:
+      - name: agora-data
+        mountPath: /app/data
+        sizeGB: 1
